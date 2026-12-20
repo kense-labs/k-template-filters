@@ -1,6 +1,6 @@
 # k-template-filters
 
-K0378 · 格式化过滤器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0378 · 格式化过滤器 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 链式模板过滤器管道，支持 trim | lower | upper | escape_html | reverse 顺序求值，严格拒绝未知过滤器名。
 
@@ -11,7 +11,7 @@ K0378 · 格式化过滤器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import template_filters;`：
 
 ```sh
-k add kense-labs/k-template-filters --version "^0.1.0"
+k add kense-labs/k-template-filters --version "^0.1.1"
 k lock
 k audit
 ```
