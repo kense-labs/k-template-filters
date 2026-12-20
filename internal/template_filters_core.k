@@ -11,14 +11,14 @@ fn run_one(src: const u8[:], name: const u8[:], dst: u8[>..]&) -> bool {
     if name == "upper" {
         for i in src.len {
             let b = src[i];
-            dst.push(if b >= 97 && b <= 122 { (b - 32) as! u8 } else { b });
+            dst.push(if b >= 97 && b <= 122 { (b - 32) } else { b });
         }
         return true;
     }
     if name == "lower" {
         for i in src.len {
             let b = src[i];
-            dst.push(if b >= 65 && b <= 90 { (b + 32) as! u8 } else { b });
+            dst.push(if b >= 65 && b <= 90 { (b + 32) } else { b });
         }
         return true;
     }
