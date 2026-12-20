@@ -1,0 +1,8 @@
+{
+  "scope": "链式模板过滤器管道，支持 trim | lower | upper | escape_html | reverse 顺序求值，严格拒绝未知过滤器名。",
+  "domain": "覆盖单/多过滤器链、合法与未知过滤器名及 HTML 字符转义共 24 组样本。",
+  "mutant": [
+    "if !ok_step {",
+    "if !ok_step && false {"
+  ]
+}
