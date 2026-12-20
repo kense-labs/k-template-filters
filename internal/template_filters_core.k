@@ -1,4 +1,4 @@
-namespace core;
+namespace template_filters_core;
 
 import std;
 

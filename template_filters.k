@@ -1,7 +1,7 @@
 namespace template_filters;
 
 import std;
-import .internal.core;
+import .internal.template_filters_core;
 
 struct FilterOut {
     result: u8[..255] = "",
@@ -29,7 +29,7 @@ fn apply_filter(input: const u8[:], pipeline: const u8[:], out: FilterOut&) -> i
         if name.len == 0 {
             return 2;
         }
-        let ok_step = core::run_one(cur[..], name, next_buf);
+        let ok_step = template_filters_core::run_one(cur[..], name, next_buf);
         if !ok_step {
             return 2;
         }
