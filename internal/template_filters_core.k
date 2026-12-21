@@ -2,7 +2,10 @@ namespace template_filters_core;
 
 import std;
 
-fn run_one(src: const u8[:], name: const u8[:], dst: u8[>..]&) -> bool {
+inline fn _k_at(b: const u8[:], i: i64) -> u8 {
+    return if i >= 0 && i < b.len { b[i] } else { 0 };
+}
+inline fn run_one(src: const u8[:], name: const u8[:], dst: u8[>..]&) -> bool {
     dst.clear();
     if name == "trim" {
         dst.append(trim(src));
@@ -24,7 +27,7 @@ fn run_one(src: const u8[:], name: const u8[:], dst: u8[>..]&) -> bool {
     }
     if name == "reverse" {
         for i in src.len {
-            dst.push(src[src.len - 1 - i]);
+            dst.push(_k_at(src[..], src.len - 1 - i));
         }
         return true;
     }
